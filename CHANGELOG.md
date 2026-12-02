@@ -2,6 +2,26 @@
 
 ## Version 7.2
 
+### Version 7.2.3.34 - 2026-12-01
+
+#### Changed
+-   Switched client version header key from `User-Agent` to `X-Kinetica-Client`.
+-   Updated underlying Java API to 7.2.3.33.
+
+#### Fixed
+-   Race condition that could cause the version to be reported as unknown.
+
+#### Security
+-   Upgraded SLF4J from 2.0.13 to 2.0.17.
+-   Upgraded Logback from 1.3.16 to 1.5.38, as 1.3.x is EOL; API unaffected, but
+    for clients that run Logback's socket server, place Janino on the classpath,
+    or let their Logback configuration file be written by others, fixes:
+    -   CVE-2026-1225
+    -   CVE-2026-9828
+    -   CVE-2026-10532
+    -   CVE-2026-13006
+
+
 ### Version 7.2.3.33 - 2026-11-18
 
 #### Changed
