@@ -2,6 +2,21 @@
 
 ## Version 7.2
 
+### Version 7.2.3.35 - 2026-12-04
+
+#### Fixed
+-   `DatabaseMetaData.getTables()`, `getColumns()` and `getTablePrivileges()`
+    returned nothing when given the catalog name that `getCatalogs()` reports,
+    so a tool that walks catalog, then schema, then tables saw an empty
+    database.  Each now accepts the catalog name in any case, and all report
+    the same name, `KINETICA`, in their catalog column.
+-   `DatabaseMetaData.getCatalogs()` named its one column `TABLE_CATALOG`, so
+    reading it as `TABLE_CAT`, the name JDBC specifies, failed with "Column
+    not found".  Code that read it by the old name must now use `TABLE_CAT`.
+-   `DatabaseMetaData.getSchemas()` with no arguments failed with "Cannot apply
+    'AND' to arguments of type '<CHAR(8)> AND <VARCHAR(256)>'".
+
+
 ### Version 7.2.3.34 - 2026-12-01
 
 #### Changed

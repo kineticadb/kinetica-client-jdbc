@@ -4,9 +4,9 @@
 <h5 align="center" style="margin:0px">
 	<a href="https://www.kinetica.com/">Website</a>
 	|
-	<a href="https://docs.kinetica.com/7.2/">Docs</a>
+	<a href="https://docs.kinetica.com/">Docs</a>
 	|
-	<a href="https://docs.kinetica.com/7.2/connectors/sql_guide/">JDBC Docs</a>
+	<a href="https://docs.kinetica.com/content/connectors/sql_guide/">JDBC Docs</a>
 	|
 	<a href="https://join.slack.com/t/kinetica-community/shared_invite/zt-1bt9x3mvr-uMKrXlSDXfy3oU~sKi84qg">Community Slack</a>   
 </h5>
@@ -79,7 +79,7 @@ for an explicit `jdbc_driver_jar_path` and remove it.
 
 For the full parameter set, including every authentication option, see the
 [Connection Guide](docs/CONNECTION_GUIDE.md) in this repository, or the
-[ODBC/JDBC Connection Guide](https://docs.kinetica.com/7.2/connectors/sql_guide/#odbc-jdbc-configuration).
+[JDBC Connection Guide](https://docs.kinetica.com/content/connectors/sql_guide/#jdbc-config).
 
 | Parameter      | Description
 | :---           | :---
@@ -127,8 +127,8 @@ parameter, and the URL of the one to use first for the `PrimaryURL` parameter:
 
 ## Documentation
 - [Connection Guide](docs/CONNECTION_GUIDE.md) - every connection-string parameter, authentication methods and examples
-- [Full Documentation](https://docs.kinetica.com/7.2/)
-- [ODBC/JDBC Connection Guide](https://docs.kinetica.com/7.2/connectors/sql_guide/)
+- [Full Documentation](https://docs.kinetica.com/)
+- [JDBC Connection Guide](https://docs.kinetica.com/content/connectors/sql_guide/)
 
 
 ## Support
