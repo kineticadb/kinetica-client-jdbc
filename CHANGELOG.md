@@ -2,7 +2,16 @@
 
 ## Version 7.2
 
+### Version 7.2.3.36 - 2026-12-17
+
+#### Changed
+-   Updated underlying Java API to 7.2.3.35.
+
+
 ### Version 7.2.3.35 - 2026-12-04
+
+#### Changed
+-   Updated underlying Java API to 7.2.3.34.
 
 #### Fixed
 -   `DatabaseMetaData.getTables()`, `getColumns()` and `getTablePrivileges()`
